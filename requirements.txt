@@ -1,0 +1,5 @@
+# 依赖清单：别人 clone 之后执行 pip install -r requirements.txt 就能跑
+
+opencv-python>=4.8.0
+mediapipe>=0.10.0,<0.11.0
+numpy<2
