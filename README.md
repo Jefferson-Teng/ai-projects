@@ -1,26 +1,27 @@
-# ai-projects
+# vision-capture
 
-我的 AI / 大模型练习项目合集，包含 Qwen 系列模型的调用、微调与评测实验。
+Python projects for real-time face, hand and body tracking using OpenCV and MediaPipe.
 
-## 目录
+This repo collects small computer-vision experiments. Each script is self-contained
+and can be run on its own. More tracking projects will be added over time.
 
-| 目录 | 内容 |
+## Projects
+
+| File | Description |
 | --- | --- |
-| `day01/` | Python 基础与数据处理 |
-| `finetune/` | Qwen 模型微调脚本 |
-| `eval/` | 评测脚本与结果 |
+| `pose_hand_tracking.py` | Tracks body pose and hand landmarks at the same time. Uses squared Euclidean distance to match each detected hand to the nearest pose wrist, fixing left/right label mismatches between the two MediaPipe models. |
 
-（上面是示例，按你实际的文件夹改）
+## How to run
 
-## 环境
+pip install -r requirements.txt
+python pose_hand_tracking.py
 
-- Python 3.10+
-- 依赖安装：`pip install -r requirements.txt`
+The script opens your webcam. Press ESC to quit.
 
-## 模型权重说明
+## Notes
 
-模型权重文件体积过大，未包含在本仓库中。
-如需复现，请从 Hugging Face 下载
+MediaPipe ships its models inside the Python package, so no weight files are stored here.
+For projects that need large model files, use Hugging Face instead.
 
 ## License
 
