@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 模型权重（体积太大，GitHub 不收）
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+models/
+checkpoints/
+outputs/
+wandb/
+runs/
+
+# 数据集
+data/
+*.parquet
+
+# 环境与密钥
+.env
+*.key
